@@ -64,13 +64,20 @@ img {
 body {
   min-height: 100vh;
   min-height: 100svh;
-  display: grid;
-  grid-template-rows: 1fr auto;
+  display: flex;
+  flex-direction: column;
   font-family: var(--ff-base);
   font-weight: var(--fw-medium);
   line-height: var(--lh-base);
   color: var(--clr-gray-950);
   background-color: var(--clr-yellow);
+}
+
+/* Empty spacer that balances the footer: both grow equally, so main is centered
+   in the viewport. On short screens the spacer collapses to 0. */
+body::before {
+  content: "";
+  flex: 1 0 0;
 }
 
 main {
@@ -161,9 +168,16 @@ main {
 
 /* ---------- Attribution ---------- */
 .attribution {
-  padding: var(--space-200);
+  flex: 1 0 0;
+  display: grid;
+  align-content: end;
   font-size: 0.6875rem;
   text-align: center;
+}
+
+/* Padding sits here so the footer itself can match the spacer exactly */
+.attribution p {
+  padding: var(--space-200);
 }
 
 .attribution a {
