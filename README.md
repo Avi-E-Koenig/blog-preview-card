@@ -19,6 +19,8 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ## Overview
 
+A responsive blog preview card: an illustration, category tag, publish date, linked article title, excerpt and author. It scales from 320px phones to desktop, and its title link responds to both mouse hover and keyboard focus.
+
 ### The challenge
 
 Users should be able to:
@@ -31,7 +33,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub repository](https://github.com/Avi-E-Koenig/blog-preview-card)
+- Solution URL: [Frontend Mentor solution](https://www.frontendmentor.io/solutions/blog-preview-card-with-semantic-html-variable-font-and-figma-tokens-CKhLVnl3hu)
+- Repository: [GitHub](https://github.com/Avi-E-Koenig/blog-preview-card)
 - Live Site URL: [avi-e-koenig.github.io/blog-preview-card](https://avi-e-koenig.github.io/blog-preview-card/)
 
 ## My process
@@ -74,7 +77,7 @@ Values come from the Figma file (colors, four text presets, spacing, radii, the 
 
 ### What tripped me up
 
-**The card came out 2px larger than the design.** My first build measured 384×524 with a 334px-wide image, against 384×522 and 336px in Figma. The cause: Figma draws the card's 1px stroke *inside* the frame, while a CSS `border` sits *outside* the padding. Subtracting the border from the padding made the content box match exactly:
+**The card came out 2px larger than the design.** My first build measured 384×524 with a 334px-wide image, against 384×522 and 336px in Figma. The cause: Figma draws the card's 1px stroke _inside_ the frame, while a CSS `border` sits _outside_ the padding. Subtracting the border from the padding made the content box match exactly:
 
 ```css
 padding: calc(var(--space-200) - var(--border-card));
