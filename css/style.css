@@ -168,6 +168,11 @@ main {
 
 .attribution a {
   color: var(--clr-gray-950);
+  text-underline-offset: 2px;
+}
+
+.attribution a:hover {
+  text-decoration-thickness: 2px;
 }
 
 .attribution a:focus-visible {
